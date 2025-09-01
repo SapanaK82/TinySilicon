@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+<title>about us</title>
+{% endblock%}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+
+{% block content %}
+
+<div class="container w-75" >
+    <div style="text-align: justify; width: 95%;">
+        <img src="{% static 'images/Electronics-and-Data-Engineering.jpg' %}" class="mt-5">
+        <p class="mt-5">
+&nbsp; &nbsp; TinySilicon was founded in 2013 as a headquarters for robotic hobbyists, tinkerers, and do-it-yourselfers in Mumbai, and quickly expanded to include younger generations of robot fans. In order to guide these young students in building their kits and start them on their robotic journey, the company began offering in-store workshops.
+Our training modules give utmost importance to design and individual thinking. All our programs would involve brainstorming design sessions to give the students an opportunity to come up with their own solutions. Our kits have minimal pre-designed parts encouraging the students to apply their own designs while fabricating their robots
+In addition to the beginner workshops, a few specialty classes emerged, including a soldering workshop and a two-part microcontroller workshop. These classes have proven popular with both teens and adults (and even some of our more advanced young builders), and offer students the opportunity to acquire a new skill that will serve them well in designing and building their own robotic creations.
+Shortly after our first year of business, in-store birthday parties were added by popular request. Featuring educational activities, team robot building, and robot servers for the parties, they have been a mainstay at our shop ever since. To satisfy parents who were jealous of their children’s birthday parties.
+        </p>
+    </div>
+</div>
+
+{% endblock%}
